@@ -1,0 +1,13 @@
+et-xmlfile
+google-generativeai
+jupyter
+jupyter-console
+notebook
+openpyxl
+overrides
+sniffio
+sounddevice
+soundfile
+srt
+types-python-dateutil
+vosk
